@@ -3,7 +3,7 @@
 Runtime hooks for the vulnerable **FitSync Pro** demo app — one per finding
 covered in the article *"What an Android App Really Does at Runtime: Hooking
 FitSync with Frida"* (four findings, plus a combined script). Validated on a
-Pixel 7 (Android 16) with Frida **17.15.3**.
+Pixel 7 (Android 16) with Frida **17.17.0**.
 
 > ⚠️ **Only ever instrument an app you own or are authorized to test.** FitSync
 > is a purpose-built vulnerable app; every value it returns is fabricated.
