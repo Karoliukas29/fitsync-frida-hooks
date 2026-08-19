@@ -1,0 +1,10 @@
+# generated build outputs (readers run ./build/build.sh to make these)
+build/dist/
+build/.work/
+node_modules/
+# never publish these
+*.apk
+*.aab
+*_decoded/
+VULNERABILITIES.md
+.DS_Store
